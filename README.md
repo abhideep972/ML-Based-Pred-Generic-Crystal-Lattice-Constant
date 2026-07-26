@@ -176,9 +176,4 @@ The pipeline:
 | Results | `results/results.csv` | CV metrics, test scores, hyperparameters |
 | Plots | `plots/` | Prediction vs truth + distribution histograms |
 
-## References
 
-- Ward et al., *Matminer: An open source toolkit for materials data mining*. Computational Materials Science (2018).
-- Ward et al., *A general-purpose machine learning framework for predicting properties of inorganic materials*. npj Computational Materials (2016).
-- Chen & Guestrin, *XGBoost: A Scalable Tree Boosting System*. KDD (2016).
-- Jain et al., *The Materials Project: A materials genome approach to accelerating materials innovation*. APL Materials (2013).
